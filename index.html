@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blue Cherry Client Pro — Support</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    color: #1d1d1f;
+    background: #f5f5f7;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #f5f5f7; background: #121214; }
+    .card { background: #1c1c1e !important; }
+    a { color: #6ab0ff !important; }
+    .muted { color: #a1a1a6 !important; }
+  }
+  header {
+    background: linear-gradient(135deg, #7a1f2b, #b3122b);
+    color: #fff;
+    padding: 56px 24px 48px;
+    text-align: center;
+  }
+  header h1 { margin: 0 0 8px; font-size: 2rem; }
+  header p { margin: 0; opacity: 0.9; }
+  main { max-width: 760px; margin: -28px auto 48px; padding: 0 20px; }
+  .card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 24px 28px;
+    margin-bottom: 20px;
+    box-shadow: 0 6px 24px rgba(0,0,0,0.08);
+  }
+  h2 { margin-top: 0; font-size: 1.25rem; }
+  a { color: #b3122b; }
+  .muted { color: #6e6e73; font-size: 0.9rem; }
+  details { margin: 12px 0; }
+  summary { cursor: pointer; font-weight: 600; }
+  footer { text-align: center; padding: 24px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Blue Cherry Client Pro</h1>
+  <p>Support &amp; Help Center</p>
+</header>
+
+<main>
+  <div class="card">
+    <h2>Contact Support</h2>
+    <p>Questions, problems, or feature requests? We're happy to help.</p>
+    <p><strong>Email:</strong> <a href="mailto:joseph.l.ross@icloud.com?subject=Blue%20Cherry%20Client%20Pro%20Support">joseph.l.ross@icloud.com</a></p>
+    <p class="muted">We typically respond within 2–3 business days. Please include your device model, iOS/macOS version, and a description of the issue.</p>
+  </div>
+
+  <div class="card">
+    <h2>About the App</h2>
+    <p>Blue Cherry Client Pro connects to your Bluecherry DVR server to view live cameras, browse recorded events, and play back recordings from your iPhone, iPad, and Mac.</p>
+  </div>
+
+  <div class="card">
+    <h2>Frequently Asked Questions</h2>
+
+    <details>
+      <summary>How do I add my server?</summary>
+      <p>Open the app, tap <em>Add Server</em>, and enter your Bluecherry server's address, port (default 7001), username, and password. The app supports both direct (LAN) and remote/tunnel connections.</p>
+    </details>
+
+    <details>
+      <summary>Live video or snapshots won't load.</summary>
+      <p>Confirm the server address and port are correct and that the device can reach the server (try the same address in a browser). On a local network with a self-signed certificate, make sure "Use SSL" matches your server's configuration.</p>
+    </details>
+
+    <details>
+      <summary>I can see recordings but they won't play.</summary>
+      <p>Playback requires that your account has permission to view recordings on the Bluecherry server. Verify recording permissions for your user in the Bluecherry server settings.</p>
+    </details>
+
+    <details>
+      <summary>The recordings list is empty.</summary>
+      <p>Recordings only appear for cameras your account is permitted to access, and within the selected time range. Confirm the camera has recorded events and that your account has the necessary permissions.</p>
+    </details>
+  </div>
+
+  <div class="card">
+    <h2>Privacy</h2>
+    <p>Blue Cherry Client Pro communicates only with the Bluecherry server(s) you configure. Server credentials are stored securely on your device. The app does not collect, sell, or share personal data. See our <a href="privacy.html">Privacy Policy</a>.</p>
+  </div>
+</main>
+
+<footer class="muted">
+  &copy; 2026 Blue Cherry Client Pro · Bluecherry is a trademark of its respective owner.
+</footer>
+</body>
+</html>
